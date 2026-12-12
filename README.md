@@ -64,7 +64,7 @@ The course favors modern ES modules and the official `three` package. Addons are
 | 027 | [Rendering on Demand and Multiple Scenes](chapters/027-rendering-on-demand-and-multiple-scenes.md) | Complete |
 | 028 | [Fog, Transparency, and Material Order](chapters/028-fog-transparency-and-material-order.md) | Complete |
 | 029 | [Render Targets and Textures from Scenes](chapters/029-render-targets-and-textures-from-scenes.md) | Complete |
-| 030 | [Post-Processing and EffectComposer](chapters/030-post-processing-and-effect-composer.md) | Planned |
+| 030 | [Post-Processing and EffectComposer](chapters/030-post-processing-and-effect-composer.md) | Complete |
 | 031 | [Shader Fundamentals and ShaderMaterial](chapters/031-shader-fundamentals-and-shadermaterial.md) | Planned |
 | 032 | [Procedural Effects and Custom Shaders](chapters/032-procedural-effects-and-custom-shaders.md) | Planned |
 | 033 | [Instancing and Many Objects](chapters/033-instancing-and-many-objects.md) | Planned |
