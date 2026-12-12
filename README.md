@@ -43,7 +43,7 @@ The course favors modern ES modules and the official `three` package. Addons are
 | 006 | [Cameras: Perspective and Orthographic](chapters/006-cameras-perspective-and-orthographic.md) | Complete |
 | 007 | [WebGLRenderer, Canvas, and Resizing](chapters/007-webglrenderer-canvas-and-resizing.md) | Complete |
 | 008 | [Built-in Geometries and Meshes](chapters/008-built-in-geometries-and-meshes.md) | Complete |
-| 009 | [BufferGeometry and Attributes](chapters/009-buffergeometry-and-attributes.md) | Planned |
+| 009 | [BufferGeometry and Attributes](chapters/009-buffergeometry-and-attributes.md) | Complete |
 | 010 | [Materials and Surface Properties](chapters/010-materials-and-surface-properties.md) | Planned |
 | 011 | [Color Management and Color Spaces](chapters/011-color-management-and-color-spaces.md) | Planned |
 | 012 | [Lights and Realistic Shading](chapters/012-lights-and-realistic-shading.md) | Planned |
