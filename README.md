@@ -52,7 +52,7 @@ The course favors modern ES modules and the official `three` package. Addons are
 | 015 | [AnimationMixer and Keyframes](chapters/015-animation-mixer-and-keyframes.md) | Complete |
 | 016 | [Controls and Camera Navigation](chapters/016-controls-and-camera-navigation.md) | Complete |
 | 017 | [Loading Assets and Progress](chapters/017-loading-assets-and-progress.md) | Complete |
-| 018 | [glTF Models and Animations](chapters/018-gltf-models-and-animations.md) | Planned |
+| 018 | [glTF Models and Animations](chapters/018-gltf-models-and-animations.md) | Complete |
 | 019 | [Environments, Backgrounds, and Skyboxes](chapters/019-environments-backgrounds-and-skyboxes.md) | Planned |
 | 020 | [Shadows and Shadow Mapping](chapters/020-shadows-and-shadow-mapping.md) | Planned |
 | 021 | [Text and Fonts](chapters/021-text-and-fonts.md) | Planned |
