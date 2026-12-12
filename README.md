@@ -46,7 +46,7 @@ The course favors modern ES modules and the official `three` package. Addons are
 | 009 | [BufferGeometry and Attributes](chapters/009-buffergeometry-and-attributes.md) | Complete |
 | 010 | [Materials and Surface Properties](chapters/010-materials-and-surface-properties.md) | Complete |
 | 011 | [Color Management and Color Spaces](chapters/011-color-management-and-color-spaces.md) | Complete |
-| 012 | [Lights and Realistic Shading](chapters/012-lights-and-realistic-shading.md) | Planned |
+| 012 | [Lights and Realistic Shading](chapters/012-lights-and-realistic-shading.md) | Complete |
 | 013 | [Textures, UVs, and Samplers](chapters/013-textures-uvs-and-samplers.md) | Planned |
 | 014 | [Animation Loop and Time](chapters/014-animation-loop-and-time.md) | Planned |
 | 015 | [AnimationMixer and Keyframes](chapters/015-animation-mixer-and-keyframes.md) | Planned |
