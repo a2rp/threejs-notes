@@ -80,7 +80,7 @@ The course favors modern ES modules and the official `three` package. Addons are
 | 043 | [Security, Assets, and Deployment](chapters/043-security-assets-and-deployment.md) | Complete |
 | 044 | [Testing and Visual Regression](chapters/044-testing-and-visual-regression.md) | Complete |
 | 045 | [Capstone: Interactive 3D Experience](chapters/045-capstone-interactive-3d-experience.md) | Complete |
-| 046 | [Glossary, Reference, and Further Learning](chapters/046-glossary-reference-and-further-learning.md) | Planned |
+| 046 | [Glossary, Reference, and Further Learning](chapters/046-glossary-reference-and-further-learning.md) | Complete |
 
 ## Course boundaries
 
