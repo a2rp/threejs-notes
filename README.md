@@ -38,7 +38,7 @@ The course favors modern ES modules and the official `three` package. Addons are
 | 001 | [3D, the Web, and Graphics Foundations](chapters/001-3d-web-and-graphics-foundations.md) | Complete |
 | 002 | [Project Setup and ES Modules](chapters/002-project-setup-and-es-modules.md) | Complete |
 | 003 | [Your First Three.js Scene](chapters/003-your-first-threejs-scene.md) | Complete |
-| 004 | [Coordinate Systems and Transforms](chapters/004-coordinate-systems-and-transforms.md) | Planned |
+| 004 | [Coordinate Systems and Transforms](chapters/004-coordinate-systems-and-transforms.md) | Complete |
 | 005 | [Scene Graph, Groups, and Object3D](chapters/005-scenegraph-groups-and-object3d.md) | Planned |
 | 006 | [Cameras: Perspective and Orthographic](chapters/006-cameras-perspective-and-orthographic.md) | Planned |
 | 007 | [WebGLRenderer, Canvas, and Resizing](chapters/007-webglrenderer-canvas-and-resizing.md) | Planned |
