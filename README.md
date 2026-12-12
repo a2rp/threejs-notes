@@ -67,7 +67,7 @@ The course favors modern ES modules and the official `three` package. Addons are
 | 030 | [Post-Processing and EffectComposer](chapters/030-post-processing-and-effect-composer.md) | Complete |
 | 031 | [Shader Fundamentals and ShaderMaterial](chapters/031-shader-fundamentals-and-shadermaterial.md) | Complete |
 | 032 | [Procedural Effects and Custom Shaders](chapters/032-procedural-effects-and-custom-shaders.md) | Complete |
-| 033 | [Instancing and Many Objects](chapters/033-instancing-and-many-objects.md) | Planned |
+| 033 | [Instancing and Many Objects](chapters/033-instancing-and-many-objects.md) | Complete |
 | 034 | [Performance, Profiling, and Disposal](chapters/034-performance-profiling-and-disposal.md) | Planned |
 | 035 | [Workers and OffscreenCanvas](chapters/035-workers-and-offscreencanvas.md) | Planned |
 | 036 | [Morph Targets and Skeletal Animation](chapters/036-morph-targets-and-skeletal-animation.md) | Planned |
