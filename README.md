@@ -69,7 +69,7 @@ The course favors modern ES modules and the official `three` package. Addons are
 | 032 | [Procedural Effects and Custom Shaders](chapters/032-procedural-effects-and-custom-shaders.md) | Complete |
 | 033 | [Instancing and Many Objects](chapters/033-instancing-and-many-objects.md) | Complete |
 | 034 | [Performance, Profiling, and Disposal](chapters/034-performance-profiling-and-disposal.md) | Complete |
-| 035 | [Workers and OffscreenCanvas](chapters/035-workers-and-offscreencanvas.md) | Planned |
+| 035 | [Workers and OffscreenCanvas](chapters/035-workers-and-offscreencanvas.md) | Complete |
 | 036 | [Morph Targets and Skeletal Animation](chapters/036-morph-targets-and-skeletal-animation.md) | Planned |
 | 037 | [Color Grading, Tone Mapping, and Output](chapters/037-color-grading-tone-mapping-and-output.md) | Planned |
 | 038 | [Accessible and Responsive 3D Experiences](chapters/038-accessible-responsive-3d-experiences.md) | Planned |
