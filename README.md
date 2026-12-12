@@ -58,7 +58,7 @@ The course favors modern ES modules and the official `three` package. Addons are
 | 021 | [Text and Fonts](chapters/021-text-and-fonts.md) | Complete |
 | 022 | [Lines, Points, and Particles](chapters/022-lines-points-and-particles.md) | Complete |
 | 023 | [Custom Geometry](chapters/023-custom-geometry.md) | Complete |
-| 024 | [Raycasting and Object Picking](chapters/024-raycasting-and-object-picking.md) | Planned |
+| 024 | [Raycasting and Object Picking](chapters/024-raycasting-and-object-picking.md) | Complete |
 | 025 | [Mouse, Touch, and Keyboard Interaction](chapters/025-mouse-touch-and-keyboard-interaction.md) | Planned |
 | 026 | [HTML Overlays and 3D Alignment](chapters/026-html-overlays-and-3d-alignment.md) | Planned |
 | 027 | [Rendering on Demand and Multiple Scenes](chapters/027-rendering-on-demand-and-multiple-scenes.md) | Planned |
