@@ -77,7 +77,7 @@ The course favors modern ES modules and the official `three` package. Addons are
 | 040 | [Physics and Collision Integration](chapters/040-physics-and-collision-integration.md) | Complete |
 | 041 | [Debugging, Context Loss, and Browser Support](chapters/041-debugging-context-loss-and-browser-support.md) | Complete |
 | 042 | [TypeScript, Frameworks, and Project Architecture](chapters/042-typescript-frameworks-and-project-architecture.md) | Complete |
-| 043 | [Security, Assets, and Deployment](chapters/043-security-assets-and-deployment.md) | Planned |
+| 043 | [Security, Assets, and Deployment](chapters/043-security-assets-and-deployment.md) | Complete |
 | 044 | [Testing and Visual Regression](chapters/044-testing-and-visual-regression.md) | Planned |
 | 045 | [Capstone: Interactive 3D Experience](chapters/045-capstone-interactive-3d-experience.md) | Planned |
 | 046 | [Glossary, Reference, and Further Learning](chapters/046-glossary-reference-and-further-learning.md) | Planned |
