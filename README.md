@@ -50,7 +50,7 @@ The course favors modern ES modules and the official `three` package. Addons are
 | 013 | [Textures, UVs, and Samplers](chapters/013-textures-uvs-and-samplers.md) | Complete |
 | 014 | [Animation Loop and Time](chapters/014-animation-loop-and-time.md) | Complete |
 | 015 | [AnimationMixer and Keyframes](chapters/015-animation-mixer-and-keyframes.md) | Complete |
-| 016 | [Controls and Camera Navigation](chapters/016-controls-and-camera-navigation.md) | Planned |
+| 016 | [Controls and Camera Navigation](chapters/016-controls-and-camera-navigation.md) | Complete |
 | 017 | [Loading Assets and Progress](chapters/017-loading-assets-and-progress.md) | Planned |
 | 018 | [glTF Models and Animations](chapters/018-gltf-models-and-animations.md) | Planned |
 | 019 | [Environments, Backgrounds, and Skyboxes](chapters/019-environments-backgrounds-and-skyboxes.md) | Planned |
