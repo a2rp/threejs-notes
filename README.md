@@ -48,7 +48,7 @@ The course favors modern ES modules and the official `three` package. Addons are
 | 011 | [Color Management and Color Spaces](chapters/011-color-management-and-color-spaces.md) | Complete |
 | 012 | [Lights and Realistic Shading](chapters/012-lights-and-realistic-shading.md) | Complete |
 | 013 | [Textures, UVs, and Samplers](chapters/013-textures-uvs-and-samplers.md) | Complete |
-| 014 | [Animation Loop and Time](chapters/014-animation-loop-and-time.md) | Planned |
+| 014 | [Animation Loop and Time](chapters/014-animation-loop-and-time.md) | Complete |
 | 015 | [AnimationMixer and Keyframes](chapters/015-animation-mixer-and-keyframes.md) | Planned |
 | 016 | [Controls and Camera Navigation](chapters/016-controls-and-camera-navigation.md) | Planned |
 | 017 | [Loading Assets and Progress](chapters/017-loading-assets-and-progress.md) | Planned |
