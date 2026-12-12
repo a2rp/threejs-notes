@@ -75,7 +75,7 @@ The course favors modern ES modules and the official `three` package. Addons are
 | 038 | [Accessible and Responsive 3D Experiences](chapters/038-accessible-responsive-3d-experiences.md) | Complete |
 | 039 | [WebXR and VR](chapters/039-webxr-and-vr.md) | Complete |
 | 040 | [Physics and Collision Integration](chapters/040-physics-and-collision-integration.md) | Complete |
-| 041 | [Debugging, Context Loss, and Browser Support](chapters/041-debugging-context-loss-and-browser-support.md) | Planned |
+| 041 | [Debugging, Context Loss, and Browser Support](chapters/041-debugging-context-loss-and-browser-support.md) | Complete |
 | 042 | [TypeScript, Frameworks, and Project Architecture](chapters/042-typescript-frameworks-and-project-architecture.md) | Planned |
 | 043 | [Security, Assets, and Deployment](chapters/043-security-assets-and-deployment.md) | Planned |
 | 044 | [Testing and Visual Regression](chapters/044-testing-and-visual-regression.md) | Planned |
